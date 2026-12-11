@@ -1,0 +1,7 @@
+# ws6e-1ff1bc
+bin/
+__pycache__/
+coverage/
+*.user
+.DS_Store
+# 9nqw-4b0c
