@@ -1,0 +1,15 @@
+{
+  "build": "ws6e-1ff1bc",
+  "stack": [
+    "javascript",
+    "csharp",
+    "python"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 207,
+  "rev": "652n-1d6d"
+}
